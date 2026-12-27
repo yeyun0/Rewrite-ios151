@@ -1,0 +1,44 @@
+name: Replace old URLs
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  replace-old-urls:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Replace old URLs in text files
+        shell: bash
+        run: |
+          set -euo pipefail
+          old1='ios151''/Rewrite'
+          old2='Yu9191''/Rewrite'
+          new='yeyun0/Rewrite-ios151'
+          grep -rlZI -e "$old1" -e "$old2" --exclude-dir=.git . | xargs -0 -r sed -i "s|${old1}|${new}|g; s|${old2}|${new}|g"
+          if grep -rnI -e "$old1" -e "$old2" --exclude-dir=.git .; then
+            echo "Old URLs still remain." >&2
+            exit 1
+          fi
+          echo "No old URLs remain."
+
+      - name: Commit and push
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "yeyun0"
+          git config user.email "yeyun0@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "Replace old ios151/Yu9191 URLs with yeyun0/Rewrite-ios151"
+          git push
