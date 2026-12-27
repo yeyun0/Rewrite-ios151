@@ -1,6 +1,6 @@
 /*
 [rewrite_local]
-^https?://cad\.everdrawing\.com/(mobile/verifyVip|.*authorize/(verify-vip|query)) url script-analyze-echo-response https://raw.githubusercontent.com/ios151/Rewrite/refs/heads/main/cad.js
+^https?://cad\.everdrawing\.com/(mobile/verifyVip|.*authorize/(verify-vip|query)) url script-analyze-echo-response https://raw.githubusercontent.com/yeyun0/Rewrite-ios151/refs/heads/main/cad.js
 
 [mitm]
 hostname = cad.everdrawing.com

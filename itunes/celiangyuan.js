@@ -4,7 +4,7 @@
 [rewrite_local]
 
 
-^https:\/\/buy\.itunes\.apple\.com\/verifyReceipt url script-response-body https://raw.githubusercontent.com/ios151/Rewrite/main/itunes/celiangyuan.js
+^https:\/\/buy\.itunes\.apple\.com\/verifyReceipt url script-response-body https://raw.githubusercontent.com/yeyun0/Rewrite-ios151/main/itunes/celiangyuan.js
 
 [mitm] 
 

@@ -5,7 +5,7 @@
 [rewrite_local]
 
 
-^https:\/\/buy\.itunes\.apple\.com\/verifyReceipt url script-response-body https://raw.githubusercontent.com/ios151/Rewrite/main/itunes/6fzyy.js
+^https:\/\/buy\.itunes\.apple\.com\/verifyReceipt url script-response-body https://raw.githubusercontent.com/yeyun0/Rewrite-ios151/main/itunes/6fzyy.js
 
 [mitm] 
 

@@ -4,7 +4,7 @@ Ptime 1.5.0
 
 [rewrite_local]
 
-^https:\/\/buy\.itunes\.apple\.com\/verifyReceipt url script-response-body https://raw.githubusercontent.com/ios151/Rewrite/main/itunes/Ptime.js
+^https:\/\/buy\.itunes\.apple\.com\/verifyReceipt url script-response-body https://raw.githubusercontent.com/yeyun0/Rewrite-ios151/main/itunes/Ptime.js
 
 [mitm] 
 

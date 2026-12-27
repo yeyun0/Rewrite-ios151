@@ -1,6 +1,6 @@
 /*
 [rewrite_local]
-https://notability.com/global url script-response-body https://raw.githubusercontent.com/ios151/Rewrite/refs/heads/main/Not.js
+https://notability.com/global url script-response-body https://raw.githubusercontent.com/yeyun0/Rewrite-ios151/refs/heads/main/Not.js
 
 [mitm]
 hostname = notability.com

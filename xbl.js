@@ -1,7 +1,7 @@
 /*
 小伴龙
 [rewrite_local]
-^https:\/\/xbl(?:pay|math|satellite)\.youban\.com url script-response-body https://raw.githubusercontent.com/ios151/Rewrite/main/xbl.js
+^https:\/\/xbl(?:pay|math|satellite)\.youban\.com url script-response-body https://raw.githubusercontent.com/yeyun0/Rewrite-ios151/main/xbl.js
 [mitm]
 
 hostname = *.youban.fun

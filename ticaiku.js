@@ -9,7 +9,7 @@
 [rewrite_local]
 
 
-https://app.txcfgl.com/api/app/user$ url script-response-body https://raw.githubusercontent.com/ios151/Rewrite/main/ticaiku.js
+https://app.txcfgl.com/api/app/user$ url script-response-body https://raw.githubusercontent.com/yeyun0/Rewrite-ios151/main/ticaiku.js
 
 [mitm] 
 

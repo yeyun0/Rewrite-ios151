@@ -3,7 +3,7 @@
 数独 3.8.0
 
 [rewrite_local]
-^https:\/\/buy\.itunes\.apple\.com\/verifyReceipt url script-response-body https://raw.githubusercontent.com/ios151/Rewrite/main/itunes/shudu.js
+^https:\/\/buy\.itunes\.apple\.com\/verifyReceipt url script-response-body https://raw.githubusercontent.com/yeyun0/Rewrite-ios151/main/itunes/shudu.js
 
 [mitm]
 hostname = buy.itunes.apple.com

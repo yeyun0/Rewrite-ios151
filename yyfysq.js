@@ -5,7 +5,7 @@
  * 会员优化
 
 [rewrite_local]
-http://api.528529.com/apple_product/ url script-response-body https://raw.githubusercontent.com/ios151/Rewrite/refs/heads/main/yyfysq.js
+http://api.528529.com/apple_product/ url script-response-body https://raw.githubusercontent.com/yeyun0/Rewrite-ios151/refs/heads/main/yyfysq.js
 
 */
 

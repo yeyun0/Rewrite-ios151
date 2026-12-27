@@ -2,7 +2,7 @@
  * 影优尽优
 
 [rewrite_local]
-https://api.douyinggongchang.com/v1 url script-response-body https://raw.githubusercontent.com/ios151/Rewrite/main/yyjy1.js
+https://api.douyinggongchang.com/v1 url script-response-body https://raw.githubusercontent.com/yeyun0/Rewrite-ios151/main/yyjy1.js
 
 
 [mitm]

@@ -7,7 +7,7 @@
 
 
 [rewrite_local]
-^https:\/\/license\.pdfexpert\.com\/api\/2\.0\/pdfexpert6\/subscription\/refresh url script-request-body https://raw.githubusercontent.com/ios151/Rewrite/main/PDFexpert.js
+^https:\/\/license\.pdfexpert\.com\/api\/2\.0\/pdfexpert6\/subscription\/refresh url script-request-body https://raw.githubusercontent.com/yeyun0/Rewrite-ios151/main/PDFexpert.js
 
 
 [mitm]

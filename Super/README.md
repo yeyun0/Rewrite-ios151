@@ -12,4 +12,4 @@
 
 ## https://iuiu.lovebabyforever.workers.dev/
 
-## https://raw.githubusercontent.com/ios151/Rewrite/refs/heads/main/Super/trojan.txt
+## https://raw.githubusercontent.com/yeyun0/Rewrite-ios151/refs/heads/main/Super/trojan.txt

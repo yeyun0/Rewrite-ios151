@@ -4,7 +4,7 @@
 [rewrite_local]
 
 #正则
-^https:\/\/api\.fzxhmy\.com\/(?:unique\/(?:backgrounds|landinginitialize|division\/material)|image\/fetch|avatar\/landing|background\/overview|member\/details|creator\/newcomers|np\/overview) url script-response-body https://raw.githubusercontent.com/ios151/Rewrite/main/zuimeibizhi.js
+^https:\/\/api\.fzxhmy\.com\/(?:unique\/(?:backgrounds|landinginitialize|division\/material)|image\/fetch|avatar\/landing|background\/overview|member\/details|creator\/newcomers|np\/overview) url script-response-body https://raw.githubusercontent.com/yeyun0/Rewrite-ios151/main/zuimeibizhi.js
 
 hostname = api.fzxhmy.com
 

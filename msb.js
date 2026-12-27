@@ -7,7 +7,7 @@
 [rewrite_local]
 
 
-https:\/\/gateway\.mashibing\.com\/edu-course\/(coursePackage\/app\/1|app\/systemCourse|courseWeb) url script-response-body https://raw.githubusercontent.com/ios151/Rewrite/refs/heads/main/msb.js
+https:\/\/gateway\.mashibing\.com\/edu-course\/(coursePackage\/app\/1|app\/systemCourse|courseWeb) url script-response-body https://raw.githubusercontent.com/yeyun0/Rewrite-ios151/refs/heads/main/msb.js
 
 [mitm] 
 

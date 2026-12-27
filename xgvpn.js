@@ -5,7 +5,7 @@
 
 [rewrite_local]
 
-^http:\/\/api\.xiguavpn\.xyz\/hot\/m_net_server_node_vmess url script-response-body https://raw.githubusercontent.com/ios151/Rewrite/main/xgvpn.js
+^http:\/\/api\.xiguavpn\.xyz\/hot\/m_net_server_node_vmess url script-response-body https://raw.githubusercontent.com/yeyun0/Rewrite-ios151/main/xgvpn.js
 
 [mitm]
 
